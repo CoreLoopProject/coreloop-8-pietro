@@ -1,6 +1,6 @@
-# Unreal Engine binary assets (Git LFS, bez lockable)
-*.uasset filter=lfs diff=lfs merge=lfs -text
-*.umap filter=lfs diff=lfs merge=lfs -text
+# Unreal Engine binary assets (Git LFS, lockable)
+*.uasset filter=lfs diff=lfs merge=lfs -text lockable
+*.umap filter=lfs diff=lfs merge=lfs -text lockable
 
 # Zewnętrzne zasoby binarne
 *.png filter=lfs diff=lfs merge=lfs -text
