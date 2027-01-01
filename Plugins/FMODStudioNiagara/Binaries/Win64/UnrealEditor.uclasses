@@ -1,0 +1,14 @@
+{
+  "BuildId": "61469031",
+  "Modules": {
+    "FMODStudioNiagara": {
+      "Classes": [
+        "FMODNiagaraEventPlayer"
+      ],
+      "Structs": [],
+      "Enums": [],
+      "Delegates": [],
+      "ScriptNames": {}
+    }
+  }
+}

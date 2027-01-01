@@ -1,0 +1,70 @@
+{
+  "BuildId": "61469031",
+  "Modules": {
+    "FMODStudio": {
+      "Classes": [
+        "FMODAmbientSound",
+        "FMODAnimNotifyPlay",
+        "FMODAsset",
+        "FMODAudioComponent",
+        "FMODAudioLinkComponent",
+        "FMODAudioLinkSettings",
+        "FMODAudioLinkSettingsFactory",
+        "FMODBank",
+        "FMODBankLookup",
+        "FMODBlueprintStatics",
+        "FMODBus",
+        "FMODCallbackHandler",
+        "FMODEvent",
+        "FMODEventControlSection",
+        "FMODEventControlTrack",
+        "FMODEventParameterTrack",
+        "FMODPort",
+        "FMODSettings",
+        "FMODSnapshot",
+        "FMODSnapshotReverb",
+        "FMODVCA"
+      ],
+      "Structs": [
+        "FMODAssetLookupRow",
+        "FMODAttenuationDetails",
+        "FMODEventControlChannel",
+        "FMODEventControlSectionTemplate",
+        "FMODEventInstance",
+        "FMODEventParameterSectionTemplate",
+        "FMODLocalizedBankRow",
+        "FMODLocalizedBankTable",
+        "FMODOcclusionDetails",
+        "FMODPlatformSettings",
+        "FMODProjectLocale"
+      ],
+      "Enums": [
+        "EFMODCodec",
+        "EFMODEventControlKey",
+        "EFMODEventProperty",
+        "EFMODLogging",
+        "EFMODOutput",
+        "EFMODPlatforms",
+        "EFMODSpeakerMode",
+        "EFMOD_STUDIO_STOP_MODE"
+      ],
+      "Delegates": [
+        "OnEventStopped__DelegateSignature",
+        "OnSoundStopped__DelegateSignature",
+        "OnTimelineBeat__DelegateSignature",
+        "OnTimelineMarker__DelegateSignature"
+      ],
+      "ScriptNames": {}
+    },
+    "FMODStudioEditor": {
+      "Classes": [
+        "FMODAmbientSoundActorFactory",
+        "FMODGenerateAssetsCommandlet"
+      ],
+      "Structs": [],
+      "Enums": [],
+      "Delegates": [],
+      "ScriptNames": {}
+    }
+  }
+}

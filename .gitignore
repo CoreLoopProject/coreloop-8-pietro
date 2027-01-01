@@ -74,3 +74,8 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+!Plugins/FMODStudio/Binaries/
+!Plugins/FMODStudio/Binaries/**
+!Plugins/FMODStudioNiagara/Binaries/
+!Plugins/FMODStudioNiagara/Binaries/**
