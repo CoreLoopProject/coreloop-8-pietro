@@ -79,3 +79,6 @@ DerivedDataCache/*
 !Plugins/FMODStudio/Binaries/**
 !Plugins/FMODStudioNiagara/Binaries/
 !Plugins/FMODStudioNiagara/Binaries/**
+
+!Plugins/GitSourceControl/Binaries/
+!Plugins/GitSourceControl/Binaries/**
