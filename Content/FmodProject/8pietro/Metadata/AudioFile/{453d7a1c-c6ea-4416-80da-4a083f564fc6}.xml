@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{453d7a1c-c6ea-4416-80da-4a083f564fc6}">
+		<property name="assetPath">
+			<value>ENV_GlassBreak_02.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.4182708333333334</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{f96169b3-4264-4bea-9cbd-697cce76ac99}</destination>
+		</relationship>
+	</object>
+</objects>
